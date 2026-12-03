@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 
 package(
     default_visibility = [
@@ -21,9 +21,9 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsensor:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam:kbuild_makefiles",
+        "//vendor/nothing/mt6878-modules/mtkcam:public_headers",
+        "//vendor/nothing/mt6878-modules/mtkcam/imgsensor:public_headers",
+        "//vendor/nothing/mt6878-modules/mtkcam:kbuild_makefiles",
     ],
     outs = [
         "imgsensor-glue/imgsensor-glue.ko",

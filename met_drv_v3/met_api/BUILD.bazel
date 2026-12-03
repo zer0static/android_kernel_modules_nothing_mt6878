@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 
 package(
     default_visibility = [
@@ -34,12 +34,12 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/met_drv_v3:kbuilds",
-        "//vendor/mediatek/kernel_modules/met_drv_v3:headers",
+        "//vendor/nothing/mt6878-modules/met_drv_v3:kbuilds",
+        "//vendor/nothing/mt6878-modules/met_drv_v3:headers",
     ],
     outs = mgk_outs,
     deps = [
-        "//vendor/mediatek/kernel_modules/met_drv_v3:met_drv_v3",
+        "//vendor/nothing/mt6878-modules/met_drv_v3:met_drv_v3",
     ],
 )
 
@@ -51,13 +51,13 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/met_drv_v3:kbuilds",
-        "//vendor/mediatek/kernel_modules/met_drv_v3:headers",
-        "//vendor/mediatek/kernel_modules/met_drv_secure_v3:headers",
+        "//vendor/nothing/mt6878-modules/met_drv_v3:kbuilds",
+        "//vendor/nothing/mt6878-modules/met_drv_v3:headers",
+        "//vendor/nothing/mt6878-modules/met_drv_secure_v3:headers",
     ],
     outs = mgk_outs,
     deps = [
-        "//vendor/mediatek/kernel_modules/met_drv_v3:met_drv_v3",
-        "//vendor/mediatek/kernel_modules/met_drv_secure_v3:met_drv_secure_v3",
+        "//vendor/nothing/mt6878-modules/met_drv_v3:met_drv_v3",
+        "//vendor/nothing/mt6878-modules/met_drv_secure_v3:met_drv_secure_v3",
     ],
 )

@@ -9,13 +9,13 @@ endif
 LOG_TAG := [BT_Drv][linux_v2]
 ifneq ($(wildcard $(KERNEL_SRC)/$(DEVICE_MODULES_REL_DIR)/Makefile.include),)
 include $(KERNEL_SRC)/$(DEVICE_MODULES_REL_DIR)/Makefile.include
-extra_symbols := $(abspath $(OUT_DIR)/../vendor/mediatek/kernel_modules/connectivity/common/Module.symvers)
-extra_symbols += $(abspath $(OUT_DIR)/../vendor/mediatek/kernel_modules/connectivity/connfem/Module.symvers)
-extra_symbols += $(abspath $(OUT_DIR)/../vendor/mediatek/kernel_modules/connectivity/conninfra/Module.symvers)
+extra_symbols := $(abspath $(OUT_DIR)/../vendor/nothing/mt6878-modules/connectivity/common/Module.symvers)
+extra_symbols += $(abspath $(OUT_DIR)/../vendor/nothing/mt6878-modules/connectivity/connfem/Module.symvers)
+extra_symbols += $(abspath $(OUT_DIR)/../vendor/nothing/mt6878-modules/connectivity/conninfra/Module.symvers)
 else
-extra_symbols := $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/common/Module.symvers)
-extra_symbols += $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/connfem/Module.symvers)
-extra_symbols += $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/conninfra/Module.symvers)
+extra_symbols := $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/common/Module.symvers)
+extra_symbols += $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/connfem/Module.symvers)
+extra_symbols += $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/conninfra/Module.symvers)
 endif
 
 all: PRIVATE_LOG_TAG := $(LOG_TAG)

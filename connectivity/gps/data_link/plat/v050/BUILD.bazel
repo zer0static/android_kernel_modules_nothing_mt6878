@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 
 package(
     default_visibility = [
@@ -14,11 +14,11 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/connectivity/gps:sources",
-        "//vendor/mediatek/kernel_modules/connectivity/gps/data_link:sources",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
+        "//vendor/nothing/mt6878-modules/connectivity/gps:sources",
+        "//vendor/nothing/mt6878-modules/connectivity/gps/data_link:sources",
+        "//vendor/nothing/mt6878-modules/connectivity/conninfra:headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
+        "//vendor/nothing/mt6878-modules/connectivity/conninfra:conninfra",
     ],
 )

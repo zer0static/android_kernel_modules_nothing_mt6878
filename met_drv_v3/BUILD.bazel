@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 
 package(
     default_visibility = [
@@ -29,7 +29,7 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/met_drv_v3/met_api:headers",
+        "//vendor/nothing/mt6878-modules/met_drv_v3/met_api:headers",
     ],
     outs = [
         "met.ko",

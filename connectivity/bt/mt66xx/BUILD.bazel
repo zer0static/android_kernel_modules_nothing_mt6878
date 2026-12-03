@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 
 package(
     default_visibility = [
@@ -37,12 +37,12 @@ define_mgk_ko(
         "Kbuild",
         "btif/Kbuild",
     ] + [
-        "//vendor/mediatek/kernel_modules/connectivity/connfem:headers",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
+        "//vendor/nothing/mt6878-modules/connectivity/connfem:headers",
+        "//vendor/nothing/mt6878-modules/connectivity/conninfra:headers",
     ],
     outs = ["bt_drv_{}.ko".format(p) for p in platforms],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
-        "//vendor/mediatek/kernel_modules/connectivity/connfem:connfem",
+        "//vendor/nothing/mt6878-modules/connectivity/conninfra:conninfra",
+        "//vendor/nothing/mt6878-modules/connectivity/connfem:connfem",
     ],
 )

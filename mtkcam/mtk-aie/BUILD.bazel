@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 package(
     default_visibility = [
         "//visibility:public",
@@ -21,7 +21,7 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
+        "//vendor/nothing/mt6878-modules/mtkcam:public_headers",
     ],
 
     outs = mgk_aie_outs,

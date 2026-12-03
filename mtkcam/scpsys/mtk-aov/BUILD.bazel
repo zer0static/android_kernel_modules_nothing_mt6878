@@ -1,4 +1,4 @@
-load("//build/bazel_mgk_rules:mgk_ko.bzl", "define_mgk_ko")
+load("//vendor/nothing/mt6878-device-modules/mgk:mgk_ko.bzl", "define_mgk_ko")
 
 package(
     default_visibility = [
@@ -11,10 +11,10 @@ define_mgk_ko(
     srcs = glob([
         "**",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
+        "//vendor/nothing/mt6878-modules/mtkcam:public_headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/mtkcam/camsys:camsys",
-        "//vendor/mediatek/kernel_modules/mtkcam/mtk-aie:mtk-aie",
+        "//vendor/nothing/mt6878-modules/mtkcam/camsys:camsys",
+        "//vendor/nothing/mt6878-modules/mtkcam/mtk-aie:mtk-aie",
     ],
 )

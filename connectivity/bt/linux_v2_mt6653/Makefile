@@ -10,7 +10,7 @@ CONFIG_SUPPORT_UARTDBG=y
 LINUXINCLUDE := $(DEVCIE_MODULES_INCLUDE) $(LINUXINCLUDE)
 endif
 
-CONN_ALPS_OUT_PATH := $(wildcard $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/))
+CONN_ALPS_OUT_PATH := $(wildcard $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/))
 CONNECTIVITY_OUT_PATH := $(strip $(if $(CONN_ALPS_OUT_PATH), $(CONN_ALPS_OUT_PATH), $(CONN_EAP_OUT_PATH)))
 
 $(info Connectivity out path = $(CONNECTIVITY_OUT_PATH))
@@ -20,14 +20,14 @@ ifneq ($(CONNECTIVITY_OUT_PATH),)
     MTK_PROJ_TYPE := sp
     ifneq ($(wildcard $(KERNEL_SRC)/$(DEVICE_MODULES_REL_DIR)/Makefile.include),)
         include $(KERNEL_SRC)/$(DEVICE_MODULES_REL_DIR)/Makefile.include
-        extra_symbols := $(abspath $(OUT_DIR)/../vendor/mediatek/kernel_modules/connectivity/common/Module.symvers)
-        extra_symbols += $(abspath $(OUT_DIR)/../vendor/mediatek/kernel_modules/connectivity/connfem/Module.symvers)
-        extra_symbols += $(abspath $(OUT_DIR)/../vendor/mediatek/kernel_modules/connectivity/conninfra_mt6653/Module.symvers)
+        extra_symbols := $(abspath $(OUT_DIR)/../vendor/nothing/mt6878-modules/connectivity/common/Module.symvers)
+        extra_symbols += $(abspath $(OUT_DIR)/../vendor/nothing/mt6878-modules/connectivity/connfem/Module.symvers)
+        extra_symbols += $(abspath $(OUT_DIR)/../vendor/nothing/mt6878-modules/connectivity/conninfra_mt6653/Module.symvers)
         M_OPTION := $(M)
     else
-        extra_symbols := $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/common/Module.symvers)
-        extra_symbols += $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/connfem/Module.symvers)
-        extra_symbols += $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/conninfra_mt6653/Module.symvers)
+        extra_symbols := $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/common/Module.symvers)
+        extra_symbols += $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/connfem/Module.symvers)
+        extra_symbols += $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/conninfra_mt6653/Module.symvers)
         M_OPTION := $(PWD)
     endif
 else
@@ -261,8 +261,8 @@ ifeq ($(MTK_PROJ_TYPE), sp)
   $(info [BT_Drv] TOP = $(TOP))
   $(info [BT_Drv] KBUILD_EXTRA_SYMBOLS = $(KBUILD_EXTRA_SYMBOLS))
   #KBUILD_EXTRA_SYMBOLS := /mfs/mtkslt1121/mtk24223/CAS_REAL/alps-dev-s0_bsp-connac3-1210--2022_03_08_12_00/merged/out_krn/target/product/mgk_64_k510/obj/ETC/conninfra.ko_intermediates/LINKED/Module.symvers
-  CONN_INFRA_SRC := $(TOP)/vendor/mediatek/kernel_modules/connectivity/conninfra_mt6653
-  CONN_FEM_SRC := $(TOP)/vendor/mediatek/kernel_modules/connectivity/connfem
+  CONN_INFRA_SRC := $(TOP)/vendor/nothing/mt6878-modules/connectivity/conninfra_mt6653
+  CONN_FEM_SRC := $(TOP)/vendor/nothing/mt6878-modules/connectivity/connfem
   ccflags-y += -I$(CONN_INFRA_SRC)/include
   ccflags-y += -I$(CONN_INFRA_SRC)/conn_drv/connv3/debug_utility
   ccflags-y += -I$(CONN_INFRA_SRC)/conn_drv/connv3/debug_utility/include

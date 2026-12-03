@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: BSD-2-Clause
 KVERSION := $(shell uname -r)
 
-CONN_ALPS_OUT_PATH := $(wildcard $(abspath $(O)/../vendor/mediatek/kernel_modules/connectivity/))
+CONN_ALPS_OUT_PATH := $(wildcard $(abspath $(O)/../vendor/nothing/mt6878-modules/connectivity/))
 CONNECTIVITY_OUT_PATH := $(if $(CONN_ALPS_OUT_PATH), $(CONN_ALPS_OUT_PATH), $(CONN_EAP_OUT_PATH))
 
 $(info Default out path=$(CONN_ALPS_OUT_PATH))
@@ -37,9 +37,9 @@ else
 endif
 
 ifneq ($(filter wlan_drv_gen4m_6989_6653%,$(_MODULE_NAME)),)
-	MODULE_PWD=../vendor/mediatek/kernel_modules/connectivity/wlan/core/gen4m_mt6653
+	MODULE_PWD=../vendor/nothing/mt6878-modules/connectivity/wlan/core/gen4m_mt6653
 else
-	MODULE_PWD=../vendor/mediatek/kernel_modules/connectivity/wlan/core/gen4m
+	MODULE_PWD=../vendor/nothing/mt6878-modules/connectivity/wlan/core/gen4m
 endif
 
 $(info gen4m depends on following symbols:[${EXTRA_SYMBOLS}])

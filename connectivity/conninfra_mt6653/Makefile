@@ -10,7 +10,7 @@ else
 	CONNINFRA_COCLOCK_SUPPORT := n
 endif
 
-MODULE_PWD=../vendor/mediatek/kernel_modules/connectivity/conninfra_mt6653
+MODULE_PWD=../vendor/nothing/mt6878-modules/connectivity/conninfra_mt6653
 
 modules modules_install clean:
 	$(MAKE) -C $(KERNEL_SRC) M=$(MODULE_PWD) $(KBUILD_OPTIONS) EXTRA_CFLAGS="$(EXTRA_CFLAGS)" KBUILD_EXTRA_SYMBOLS="$(EXTRA_SYMBOLS)" CFG_CONNINFRA_COCLOCK_SUPPORT="$(CONNINFRA_COCLOCK_SUPPORT)" $(@)
